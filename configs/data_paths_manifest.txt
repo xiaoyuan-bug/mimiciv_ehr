@@ -1,0 +1,7 @@
+Raw/processed data locations referenced by scripts:
+- /ibex/project/c2205/xiaoyuan/mimiciv/notes/three_datasets_merged_final_for_complete.csv
+- /ibex/project/c2205/xiaoyuan/mimiciv/notes/three_datasets_merged_final_for_train.csv
+- /ibex/project/c2205/xiaoyuan/mimiciv/notes/three_datasets_merged_final_for_test.csv
+- /ibex/project/c2205/xiaoyuan/mimiciv/notes/lab_prescrb_demo_adms_org_final_with_ner_pca_noteemb128.csv
+- /ibex/project/c2205/xiaoyuan/mimiciv/notes/lab_prescrb_demo_adms_org_final_with_ner_pca_noteemb20.csv
+- /ibex/project/c2205/xiaoyuan/mimiciv/prescriptions.csv
